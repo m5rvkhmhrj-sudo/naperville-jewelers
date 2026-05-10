@@ -1,0 +1,19 @@
+# Netlify config — used automatically when the repo is connected to Netlify.
+# (The _headers file applies the security headers; this file controls build + redirects.)
+
+[build]
+  publish = "."
+
+# Force the canonical apex (or www — pick ONE and stick with it).
+# Uncomment whichever direction you want, never both.
+# [[redirects]]
+#   from = "https://www.napervillejewelers.com/*"
+#   to   = "https://napervillejewelers.com/:splat"
+#   status = 301
+#   force = true
+
+# 404 fallback — Netlify will serve 404.html for any unmatched path.
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
