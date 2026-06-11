@@ -159,7 +159,7 @@
     if (/(gold|buy|sell|cash)/.test(t))
       return "Yes — we buy scrap gold, broken chains, old rings, and mismatched earrings. Honest evaluation, cash on the spot. Bring it in anytime during open hours.";
     if (/(where|address|location|map|direction)/.test(t))
-      return "We're at <strong>120 Water Street, Naperville, IL 60540</strong>. <a href='https://www.google.com/maps?q=120+Water+St+Naperville+IL' target='_blank' rel='noopener noreferrer'>Open in Google Maps →</a>";
+      return "We're at <strong>120 W Water Street, Naperville, IL 60540</strong>. <a href='https://www.google.com/maps?q=120+W+Water+St+Naperville+IL' target='_blank' rel='noopener noreferrer'>Open in Google Maps →</a>";
     if (/(repair|fix|broken|sizing)/.test(t))
       return "We handle most jewelry repairs in‑house — sizing, soldering, prongs, chain repair. Many are same‑day. Drop by or call <a href='tel:6307189036'>630‑718‑9036</a>.";
     if (/(appraisal|insurance)/.test(t))
